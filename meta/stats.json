@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-02T22:19:24.734511+00:00",
+  "generated_utc": "2026-12-03T00:30:37.550064+00:00",
   "sources": {
     "ads": [
       "https://raw.githubusercontent.com/blocklistproject/Lists/master/ads.txt"
@@ -75,18 +75,18 @@
       "retained_urls": 0
     },
     "malware": {
-      "domains": 96717,
-      "ips": 76378,
-      "urls_for_yara": 260290,
-      "retained_domains": 95190,
-      "retained_ips": 74793,
-      "retained_urls": 259555
+      "domains": 96730,
+      "ips": 76382,
+      "urls_for_yara": 260295,
+      "retained_domains": 95195,
+      "retained_ips": 74799,
+      "retained_urls": 259560
     },
     "stealer": {
-      "domains": 13799,
+      "domains": 13807,
       "ips": 1903,
       "urls_for_yara": 14423,
-      "retained_domains": 13200,
+      "retained_domains": 13203,
       "retained_ips": 1812,
       "retained_urls": 14197
     },
@@ -99,11 +99,11 @@
       "retained_urls": 76
     },
     "c2": {
-      "domains": 15721,
+      "domains": 15729,
       "ips": 18460,
       "urls_for_yara": 12430,
-      "retained_domains": 15441,
-      "retained_ips": 17833,
+      "retained_domains": 15444,
+      "retained_ips": 17834,
       "retained_urls": 12356
     },
     "rat": {
@@ -115,12 +115,12 @@
       "retained_urls": 217
     },
     "botnet": {
-      "domains": 15438,
-      "ips": 17139,
-      "urls_for_yara": 13208,
-      "retained_domains": 15104,
-      "retained_ips": 16768,
-      "retained_urls": 13013
+      "domains": 15446,
+      "ips": 17144,
+      "urls_for_yara": 13213,
+      "retained_domains": 15107,
+      "retained_ips": 16775,
+      "retained_urls": 13018
     },
     "backdoor": {
       "domains": 46,
@@ -139,10 +139,10 @@
       "retained_urls": 122
     },
     "loader": {
-      "domains": 67639,
+      "domains": 67644,
       "ips": 1223,
       "urls_for_yara": 13393,
-      "retained_domains": 67045,
+      "retained_domains": 67047,
       "retained_ips": 1164,
       "retained_urls": 13048
     },
