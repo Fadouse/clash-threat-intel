@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-10T00:25:21.878078+00:00",
+  "generated_utc": "2026-12-10T02:36:59.586669+00:00",
   "sources": {
     "ads": [
       "https://raw.githubusercontent.com/blocklistproject/Lists/master/ads.txt"
@@ -75,18 +75,18 @@
       "retained_urls": 0
     },
     "malware": {
-      "domains": 98516,
-      "ips": 77418,
-      "urls_for_yara": 263376,
-      "retained_domains": 96943,
-      "retained_ips": 75581,
-      "retained_urls": 262530
+      "domains": 98518,
+      "ips": 77420,
+      "urls_for_yara": 263381,
+      "retained_domains": 96961,
+      "retained_ips": 75733,
+      "retained_urls": 262687
     },
     "stealer": {
-      "domains": 14884,
+      "domains": 14886,
       "ips": 1936,
       "urls_for_yara": 14781,
-      "retained_domains": 14094,
+      "retained_domains": 14110,
       "retained_ips": 1843,
       "retained_urls": 14556
     },
@@ -99,12 +99,12 @@
       "retained_urls": 76
     },
     "c2": {
-      "domains": 16472,
-      "ips": 19290,
-      "urls_for_yara": 12795,
-      "retained_domains": 16188,
-      "retained_ips": 18380,
-      "retained_urls": 12524
+      "domains": 16474,
+      "ips": 19292,
+      "urls_for_yara": 12800,
+      "retained_domains": 16192,
+      "retained_ips": 18531,
+      "retained_urls": 12680
     },
     "rat": {
       "domains": 4741,
@@ -115,12 +115,12 @@
       "retained_urls": 259
     },
     "botnet": {
-      "domains": 16306,
-      "ips": 18019,
-      "urls_for_yara": 13756,
-      "retained_domains": 15869,
-      "retained_ips": 17365,
-      "retained_urls": 13460
+      "domains": 16308,
+      "ips": 18021,
+      "urls_for_yara": 13761,
+      "retained_domains": 15873,
+      "retained_ips": 17518,
+      "retained_urls": 13617
     },
     "backdoor": {
       "domains": 46,
@@ -142,7 +142,7 @@
       "domains": 68655,
       "ips": 1427,
       "urls_for_yara": 16094,
-      "retained_domains": 67997,
+      "retained_domains": 68011,
       "retained_ips": 1393,
       "retained_urls": 15828
     },
