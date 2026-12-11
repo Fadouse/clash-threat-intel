@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-11T02:25:52.158625+00:00",
+  "generated_utc": "2026-12-11T04:18:54.362752+00:00",
   "sources": {
     "ads": [
       "https://raw.githubusercontent.com/blocklistproject/Lists/master/ads.txt"
@@ -75,18 +75,18 @@
       "retained_urls": 0
     },
     "malware": {
-      "domains": 98639,
-      "ips": 77542,
+      "domains": 98644,
+      "ips": 77547,
       "urls_for_yara": 263478,
-      "retained_domains": 97335,
-      "retained_ips": 75833,
-      "retained_urls": 262988
+      "retained_domains": 97351,
+      "retained_ips": 75843,
+      "retained_urls": 262997
     },
     "stealer": {
-      "domains": 14957,
+      "domains": 14962,
       "ips": 1936,
       "urls_for_yara": 14796,
-      "retained_domains": 14369,
+      "retained_domains": 14383,
       "retained_ips": 1845,
       "retained_urls": 14641
     },
@@ -99,28 +99,28 @@
       "retained_urls": 76
     },
     "c2": {
-      "domains": 16541,
-      "ips": 19379,
+      "domains": 16546,
+      "ips": 19384,
       "urls_for_yara": 12825,
-      "retained_domains": 16308,
-      "retained_ips": 18588,
-      "retained_urls": 12771
+      "retained_domains": 16312,
+      "retained_ips": 18591,
+      "retained_urls": 12772
     },
     "rat": {
       "domains": 4747,
-      "ips": 5032,
+      "ips": 5033,
       "urls_for_yara": 290,
       "retained_domains": 4593,
       "retained_ips": 4674,
       "retained_urls": 260
     },
     "botnet": {
-      "domains": 16374,
-      "ips": 18117,
+      "domains": 16379,
+      "ips": 18122,
       "urls_for_yara": 13800,
-      "retained_domains": 15985,
-      "retained_ips": 17577,
-      "retained_urls": 13690
+      "retained_domains": 15989,
+      "retained_ips": 17587,
+      "retained_urls": 13698
     },
     "backdoor": {
       "domains": 46,
@@ -142,7 +142,7 @@
       "domains": 68691,
       "ips": 1450,
       "urls_for_yara": 16154,
-      "retained_domains": 68353,
+      "retained_domains": 68365,
       "retained_ips": 1409,
       "retained_urls": 15995
     },
