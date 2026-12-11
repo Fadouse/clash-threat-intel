@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-11T18:21:51.597684+00:00",
+  "generated_utc": "2026-12-11T20:21:33.952340+00:00",
   "sources": {
     "ads": [
       "https://raw.githubusercontent.com/blocklistproject/Lists/master/ads.txt"
@@ -75,18 +75,18 @@
       "retained_urls": 0
     },
     "malware": {
-      "domains": 98732,
-      "ips": 77668,
+      "domains": 98738,
+      "ips": 77681,
       "urls_for_yara": 263578,
-      "retained_domains": 97497,
-      "retained_ips": 75943,
+      "retained_domains": 97507,
+      "retained_ips": 75953,
       "retained_urls": 263036
     },
     "stealer": {
-      "domains": 14989,
+      "domains": 14992,
       "ips": 1937,
       "urls_for_yara": 14803,
-      "retained_domains": 14485,
+      "retained_domains": 14491,
       "retained_ips": 1850,
       "retained_urls": 14657
     },
@@ -99,26 +99,26 @@
       "retained_urls": 76
     },
     "c2": {
-      "domains": 16587,
-      "ips": 19484,
+      "domains": 16591,
+      "ips": 19489,
       "urls_for_yara": 12837,
-      "retained_domains": 16357,
-      "retained_ips": 18665,
+      "retained_domains": 16361,
+      "retained_ips": 18668,
       "retained_urls": 12788
     },
     "rat": {
       "domains": 4754,
-      "ips": 5047,
+      "ips": 5055,
       "urls_for_yara": 290,
-      "retained_domains": 4596,
-      "retained_ips": 4689,
+      "retained_domains": 4599,
+      "retained_ips": 4695,
       "retained_urls": 260
     },
     "botnet": {
-      "domains": 16421,
-      "ips": 18200,
+      "domains": 16425,
+      "ips": 18205,
       "urls_for_yara": 13813,
-      "retained_domains": 16034,
+      "retained_domains": 16038,
       "retained_ips": 17630,
       "retained_urls": 13709
     },
@@ -139,10 +139,10 @@
       "retained_urls": 136
     },
     "loader": {
-      "domains": 68736,
+      "domains": 68738,
       "ips": 1461,
       "urls_for_yara": 16242,
-      "retained_domains": 68468,
+      "retained_domains": 68471,
       "retained_ips": 1417,
       "retained_urls": 16017
     },
