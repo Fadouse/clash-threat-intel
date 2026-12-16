@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-16T20:26:53.664861+00:00",
+  "generated_utc": "2026-12-16T22:25:48.374086+00:00",
   "sources": {
     "ads": [
       "https://raw.githubusercontent.com/blocklistproject/Lists/master/ads.txt"
@@ -75,18 +75,18 @@
       "retained_urls": 0
     },
     "malware": {
-      "domains": 99736,
+      "domains": 99750,
       "ips": 78539,
-      "urls_for_yara": 264296,
-      "retained_domains": 98234,
-      "retained_ips": 76895,
-      "retained_urls": 263480
+      "urls_for_yara": 264303,
+      "retained_domains": 98246,
+      "retained_ips": 76961,
+      "retained_urls": 263482
     },
     "stealer": {
-      "domains": 15462,
+      "domains": 15466,
       "ips": 1985,
       "urls_for_yara": 14946,
-      "retained_domains": 14828,
+      "retained_domains": 14831,
       "retained_ips": 1879,
       "retained_urls": 14718
     },
@@ -99,11 +99,11 @@
       "retained_urls": 76
     },
     "c2": {
-      "domains": 16982,
+      "domains": 16985,
       "ips": 20199,
       "urls_for_yara": 13030,
       "retained_domains": 16664,
-      "retained_ips": 19473,
+      "retained_ips": 19539,
       "retained_urls": 12843
     },
     "rat": {
@@ -115,11 +115,11 @@
       "retained_urls": 272
     },
     "botnet": {
-      "domains": 16806,
+      "domains": 16809,
       "ips": 18752,
       "urls_for_yara": 14137,
       "retained_domains": 16344,
-      "retained_ips": 18264,
+      "retained_ips": 18332,
       "retained_urls": 13852
     },
     "backdoor": {
@@ -139,12 +139,12 @@
       "retained_urls": 150
     },
     "loader": {
-      "domains": 69278,
+      "domains": 69289,
       "ips": 1528,
-      "urls_for_yara": 16595,
-      "retained_domains": 68821,
+      "urls_for_yara": 16602,
+      "retained_domains": 68833,
       "retained_ips": 1496,
-      "retained_urls": 16314
+      "retained_urls": 16316
     },
     "banker": {
       "domains": 122,
@@ -191,7 +191,7 @@
       "ips": 101,
       "urls_for_yara": 72,
       "retained_domains": 733,
-      "retained_ips": 94,
+      "retained_ips": 99,
       "retained_urls": 72
     }
   }
