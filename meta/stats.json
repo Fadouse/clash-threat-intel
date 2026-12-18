@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-18T10:23:43.104400+00:00",
+  "generated_utc": "2026-12-18T12:26:27.056110+00:00",
   "sources": {
     "ads": [
       "https://raw.githubusercontent.com/blocklistproject/Lists/master/ads.txt"
@@ -75,18 +75,18 @@
       "retained_urls": 0
     },
     "malware": {
-      "domains": 100700,
-      "ips": 78861,
-      "urls_for_yara": 266590,
-      "retained_domains": 99138,
-      "retained_ips": 77254,
-      "retained_urls": 265192
+      "domains": 100716,
+      "ips": 78868,
+      "urls_for_yara": 266609,
+      "retained_domains": 99146,
+      "retained_ips": 77263,
+      "retained_urls": 265211
     },
     "stealer": {
-      "domains": 15592,
-      "ips": 2022,
-      "urls_for_yara": 15009,
-      "retained_domains": 15013,
+      "domains": 15599,
+      "ips": 2023,
+      "urls_for_yara": 15010,
+      "retained_domains": 15018,
       "retained_ips": 1917,
       "retained_urls": 14757
     },
@@ -99,11 +99,11 @@
       "retained_urls": 76
     },
     "c2": {
-      "domains": 17409,
-      "ips": 20427,
-      "urls_for_yara": 15106,
-      "retained_domains": 17102,
-      "retained_ips": 19706,
+      "domains": 17416,
+      "ips": 20430,
+      "urls_for_yara": 15108,
+      "retained_domains": 17107,
+      "retained_ips": 19705,
       "retained_urls": 14401
     },
     "rat": {
@@ -115,12 +115,12 @@
       "retained_urls": 1802
     },
     "botnet": {
-      "domains": 17242,
-      "ips": 18981,
-      "urls_for_yara": 16262,
-      "retained_domains": 16783,
-      "retained_ips": 18442,
-      "retained_urls": 15444
+      "domains": 17249,
+      "ips": 18989,
+      "urls_for_yara": 16278,
+      "retained_domains": 16788,
+      "retained_ips": 18450,
+      "retained_urls": 15460
     },
     "backdoor": {
       "domains": 51,
@@ -133,18 +133,18 @@
     "miner": {
       "domains": 147,
       "ips": 392,
-      "urls_for_yara": 206,
+      "urls_for_yara": 211,
       "retained_domains": 73,
       "retained_ips": 352,
       "retained_urls": 157
     },
     "loader": {
-      "domains": 69545,
-      "ips": 1559,
-      "urls_for_yara": 16777,
-      "retained_domains": 69032,
+      "domains": 69554,
+      "ips": 1560,
+      "urls_for_yara": 16787,
+      "retained_domains": 69035,
       "retained_ips": 1497,
-      "retained_urls": 16398
+      "retained_urls": 16401
     },
     "banker": {
       "domains": 124,
