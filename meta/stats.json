@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-28T22:26:25.254303+00:00",
+  "generated_utc": "2026-12-29T00:33:02.584822+00:00",
   "sources": {
     "ads": [
       "https://raw.githubusercontent.com/blocklistproject/Lists/master/ads.txt"
@@ -75,18 +75,18 @@
       "retained_urls": 0
     },
     "malware": {
-      "domains": 104504,
-      "ips": 79972,
-      "urls_for_yara": 268357,
-      "retained_domains": 102413,
+      "domains": 104734,
+      "ips": 80025,
+      "urls_for_yara": 268364,
+      "retained_domains": 102403,
       "retained_ips": 78332,
-      "retained_urls": 267574
+      "retained_urls": 267575
     },
     "stealer": {
-      "domains": 16279,
+      "domains": 16286,
       "ips": 2074,
-      "urls_for_yara": 15185,
-      "retained_domains": 15755,
+      "urls_for_yara": 15186,
+      "retained_domains": 15758,
       "retained_ips": 1991,
       "retained_urls": 14976
     },
@@ -99,11 +99,11 @@
       "retained_urls": 77
     },
     "c2": {
-      "domains": 19292,
-      "ips": 21122,
-      "urls_for_yara": 15248,
-      "retained_domains": 18481,
-      "retained_ips": 20442,
+      "domains": 19530,
+      "ips": 21175,
+      "urls_for_yara": 15249,
+      "retained_domains": 18483,
+      "retained_ips": 20443,
       "retained_urls": 15212
     },
     "rat": {
@@ -115,12 +115,12 @@
       "retained_urls": 1803
     },
     "botnet": {
-      "domains": 19143,
-      "ips": 19701,
-      "urls_for_yara": 16725,
-      "retained_domains": 18152,
-      "retained_ips": 19267,
-      "retained_urls": 16534
+      "domains": 19381,
+      "ips": 19756,
+      "urls_for_yara": 16728,
+      "retained_domains": 18154,
+      "retained_ips": 19265,
+      "retained_urls": 16535
     },
     "backdoor": {
       "domains": 51,
@@ -139,10 +139,10 @@
       "retained_urls": 241
     },
     "loader": {
-      "domains": 71875,
+      "domains": 71884,
       "ips": 1822,
-      "urls_for_yara": 18215,
-      "retained_domains": 71453,
+      "urls_for_yara": 18220,
+      "retained_domains": 71454,
       "retained_ips": 1737,
       "retained_urls": 17850
     },
