@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-31T00:32:06.735901+00:00",
+  "generated_utc": "2026-12-31T02:27:27.289525+00:00",
   "sources": {
     "ads": [
       "https://raw.githubusercontent.com/blocklistproject/Lists/master/ads.txt"
@@ -75,15 +75,15 @@
       "retained_urls": 0
     },
     "malware": {
-      "domains": 105624,
-      "ips": 80518,
-      "urls_for_yara": 268516,
+      "domains": 105632,
+      "ips": 80519,
+      "urls_for_yara": 268520,
       "retained_domains": 103856,
-      "retained_ips": 78747,
-      "retained_urls": 267818
+      "retained_ips": 78746,
+      "retained_urls": 267819
     },
     "stealer": {
-      "domains": 16469,
+      "domains": 16472,
       "ips": 2079,
       "urls_for_yara": 15201,
       "retained_domains": 15832,
@@ -99,7 +99,7 @@
       "retained_urls": 81
     },
     "c2": {
-      "domains": 20197,
+      "domains": 20200,
       "ips": 21614,
       "urls_for_yara": 15256,
       "retained_domains": 19584,
@@ -111,13 +111,13 @@
       "ips": 5357,
       "urls_for_yara": 1821,
       "retained_domains": 5198,
-      "retained_ips": 4936,
+      "retained_ips": 4937,
       "retained_urls": 1804
     },
     "botnet": {
-      "domains": 20036,
-      "ips": 20165,
-      "urls_for_yara": 16769,
+      "domains": 20041,
+      "ips": 20167,
+      "urls_for_yara": 16772,
       "retained_domains": 19313,
       "retained_ips": 19606,
       "retained_urls": 16567
@@ -132,19 +132,19 @@
     },
     "miner": {
       "domains": 234,
-      "ips": 453,
-      "urls_for_yara": 325,
+      "ips": 454,
+      "urls_for_yara": 326,
       "retained_domains": 162,
       "retained_ips": 398,
       "retained_urls": 245
     },
     "loader": {
-      "domains": 72107,
-      "ips": 1836,
-      "urls_for_yara": 18340,
-      "retained_domains": 71700,
+      "domains": 72111,
+      "ips": 1837,
+      "urls_for_yara": 18341,
+      "retained_domains": 71701,
       "retained_ips": 1793,
-      "retained_urls": 18073
+      "retained_urls": 18074
     },
     "banker": {
       "domains": 124,
